@@ -5,6 +5,9 @@
 #include <arpa/inet.h>
 #include <sys/socket.h>
 #include <fcntl.h>
+#include <netdb.h>
+#include <sys/wait.h>
+#include<signal.h> 
 
 void error_handling(char* message)
 {
